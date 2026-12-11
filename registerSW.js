@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/socri-app/sw.js', { scope: '/socri-app/' })})}
